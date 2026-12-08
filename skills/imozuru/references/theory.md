@@ -36,6 +36,7 @@ SKILL.md の各決まりがどの原文のどこから来たかをここにま�
 | 検索役に検索語を同時に投げさせる（並列の検索で、複雑な問いの調査時間が最大90%減った） | Anthropic 2025 "How we built our multi-agent research system" | `~/research/research-agent-speed-accuracy/sources/anthropic-2025-multi-agent-research.md` L103 |
 | 渡す前に、書いていない別のエージェント（確認役）に確かめさせる（まっさらな文脈の確認役は、書いた側が見ない所まで深く見る） | Cognition 2026（multi-agents working） | 同 `sources/cognition-2026-multi-agents-working.md` L73 |
 | 引用が原文に在っても、中身の事実が正しいとは限らない（リンクは94%超が生きているのに、事実が正しいのは39〜77%） | arXiv 2605.06635 | 同 `sources/arxiv-2605.06635-cited-not-verified.md` L35 |
+| 検索役（Haiku）の報告の数字・名前は、原文と違うことがある。2026-12-08 の試行で、Q2 は上限の数（原文 300万件を 200万件）、Q3 は4件の数字（費用削減 48.3% を 51.7% など、「節約が消えた」と原文の「74%減」）と1件の名前（本文では ParallelResearch の論文を FlashResearch と報告）。どれも親が原文を grep して見つけた | 2026-12-08 の試行（`~/research/_imozuru-eval/runs/v2/*/log.md`） | 同フォルダの README.md |
 | 改善の効果は、固定した問い3つを別の AI（Codex）に採点させて比べる。採点は同じ材料でも±1点ほどぶれる | 2026-12-08 の試行（`~/research/_imozuru-eval/`） | 同フォルダの README.md |
 
 ## 試行で分かった、流れの側の事実
