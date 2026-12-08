@@ -8,7 +8,7 @@ digest.py と report.py の照合で分かるのは「引用が原文に在る�
 
 使い方:
     review.py searchlog <topic_dir>
-        queries.jsonl から sources/_search-log.md を作る。1行 = 1検索語。
+        queries.jsonl から sources/_search-log.md を作る。1行 = 1検索語・ヒットの題名を全件。
         「探したが見つからなかった」と書く文は、この行を引用して根拠にする（digest.py の照合にそのまま通る）。
     review.py packet <topic_dir> [--out <file>]
         確認役に渡す材料（既定 <topic_dir>/review-packet.json）を作る。
@@ -57,8 +57,9 @@ def searchlog(topic: Path) -> int:
     out = ["# 検索の記録（queries.jsonl から機械で作った。手で直さない）", ""]
     for r in rows:
         hits = r.get("hits") or []
-        titles = " / ".join(label(h) for h in hits[:8])
-        more = f" ほか{len(hits) - 8}件" if len(hits) > 8 else ""
+        # 全件を載せる。途中で切ると「挙がらなかった」の根拠にならない（2026-12-08 の確認役の指摘）
+        titles = " / ".join(label(h) for h in hits)
+        more = ""
         out.append(f"周{r.get('round', '?')} | {r.get('by', '不明')} | {r.get('method', '')} | "
                    f"検索語「{r.get('query', '')}」 | ヒット {len(hits)}件"
                    + (f": {titles}{more}" if hits else ""))
