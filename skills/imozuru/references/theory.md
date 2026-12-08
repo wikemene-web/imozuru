@@ -33,6 +33,10 @@ SKILL.md の各決まりがどの原文のどこから来たかをここにま�
 | 知らない用語は粒度の粗い順に＝百科事典 → 専門事典 → 教科書・講義資料 → サーベイ → 原著 | 横井祥 2017 「Examine the meaning of unknown terms」（Speaker Deck） | `eumesy-unknown-terms.md` L343-373 |
 | 情報の匂い（information scent）で次にたどる先を選ぶ | Pirolli & Card 1999 "Information foraging"（本体は有料・DOI 10.1037/0033-295x.106.4.643） | 未取得。LLM に当てた例は `arxiv-2505.09316-scent-of-knowledge.txt` |
 | 詳細レポートの各編末尾に確かめる問い（`quiz`）を置く（読み返すより自分をテストするほうが定着する） | Dunlosky ら 2013（テスト効果 / practice testing） | 詳細レポートの `quiz` 仕様の根拠 |
+| 検索役に検索語を同時に投げさせる（並列の検索で、複雑な問いの調査時間が最大90%減った） | Anthropic 2025 "How we built our multi-agent research system" | `~/research/research-agent-speed-accuracy/sources/anthropic-2025-multi-agent-research.md` L103 |
+| 渡す前に、書いていない別のエージェント（確認役）に確かめさせる（まっさらな文脈の確認役は、書いた側が見ない所まで深く見る） | Cognition 2026（multi-agents working） | 同 `sources/cognition-2026-multi-agents-working.md` L73 |
+| 引用が原文に在っても、中身の事実が正しいとは限らない（リンクは94%超が生きているのに、事実が正しいのは39〜77%） | arXiv 2605.06635 | 同 `sources/arxiv-2605.06635-cited-not-verified.md` L35 |
+| 改善の効果は、固定した問い3つを別の AI（Codex）に採点させて比べる。採点は同じ材料でも±1点ほどぶれる | 2026-12-08 の試行（`~/research/_imozuru-eval/`） | 同フォルダの README.md |
 
 ## 試行で分かった、流れの側の事実
 
